@@ -1,5 +1,5 @@
 /* 101 记忆卡 · 离线缓存 */
-const CACHE = 'zcards-101-v6';
+const CACHE = 'zcards-101-v8';
 
 const ASSETS = [
   './',

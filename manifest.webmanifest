@@ -1,7 +1,7 @@
 {
-  "name": "101 记忆卡",
+  "name": "101记忆卡",
   "short_name": "101记忆卡",
-  "description": "考研政治 101 记忆卡，五科共 190 张，离线可用",
+  "description": "考研政治101记忆卡，五科共 190 张，离线可用",
   "lang": "zh-CN",
   "start_url": "./index.html",
   "scope": "./",
