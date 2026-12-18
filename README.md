@@ -1,2 +1,42 @@
-# zcards
-Memory fresh. For personal use. 
+# 101 记忆卡
+
+考研政治 101 五科记忆卡，共 190 张。单页静态站点，无外部依赖，可离线使用。
+
+## 五组卡
+
+| 文件 | 科目 | 张数 | 范围 |
+|---|---|---:|---|
+| mayuan.html | 马原 | 68 | ★★★ |
+| maozhongte.html | 毛中特（含新思想） | 44 | ★★★ + ★★ |
+| shigang.html | 史纲 | 21 | ★★★ |
+| sixiu.html | 思修法基 | 11 | ★★★ |
+| shizheng.html | 时政 | 46 | 2026 必背 |
+
+## 部署到 GitHub Pages
+
+1. 新建仓库 `zcards`，选 Public
+2. 上传本目录全部文件（含 `icons/` 文件夹）
+3. Settings → Pages → Source 选 Deploy from a branch → `main` / `/(root)` → Save
+4. 访问 `https://<用户名>.github.io/zcards/`
+
+## 手机安装
+
+- iPhone：Safari 打开 → 分享 → 添加到主屏幕
+- 安卓：Chrome 打开 → ⋮ → 安装应用
+
+首次打开必须联网，等页面加载完离线缓存才会写入。
+
+## 更新内容
+
+改动任何卡片文件后，必须同时修改 `sw.js` 的缓存版本号（`zcards-101-v1` → v2），否则浏览器会继续用旧缓存。
+
+## 数据
+
+- 进度与批注存在浏览器 localStorage，按域名隔离
+- 换域名、清缓存、换设备都会丢
+- 备份：各卡组「卡片库 → ⤒」导出 JSON；「⤓」粘贴 JSON 可恢复进度与批注
+
+## 来源
+
+- 马原、毛中特、史纲、思修法基：Z101 全文星标条目（★★★，毛中特加 ★★）
+- 时政：2026 年 12 月时政文稿与专题附件，只收必背要点
